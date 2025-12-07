@@ -15,6 +15,7 @@ I'm interested in open data, data-viz and the open web.
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/C%23-7153DC?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCiAgPHRpdGxlPkMjPC90aXRsZT4NCiAgPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTEuMTk0IDcuNTQzdjguOTEzYzAgMS4xMDMuNTg4IDIuMTIyIDEuNTQ0IDIuNjc0bDcuNzE4IDQuNDU2YTMuMDg2IDMuMDg2IDAgMCAwIDMuMDg4IDBsNy43MTgtNC40NTZhMy4wODcgMy4wODcgMCAwIDAgMS41NDQtMi42NzRWNy41NDNhMy4wODQgMy4wODQgMCAwIDAtMS41NDQtMi42NzNMMTMuNTQ0LjQxNGEzLjA4NiAzLjA4NiAwIDAgMC0zLjA4OCAwTDIuNzM4IDQuODdhMy4wODUgMy4wODUgMCAwIDAtMS41NDQgMi42NzNabTUuNDAzIDIuOTE0djMuMDg3YS43Ny43NyAwIDAgMCAuNzcyLjc3Mi43NzMuNzczIDAgMCAwIC43NzItLjc3Mi43NzMuNzczIDAgMCAxIDEuMzE3LS41NDYuNzc1Ljc3NSAwIDAgMSAuMjI2LjU0NiAyLjMxNCAyLjMxNCAwIDEgMS00LjYzMSAwdi0zLjA4N2MwLS42MTUuMjQ0LTEuMjAzLjY3OS0xLjYzN2EyLjMxMiAyLjMxMiAwIDAgMSAzLjI3NCAwYy40MzQuNDM0LjY3OCAxLjAyMy42NzggMS42MzdhLjc2OS43NjkgMCAwIDEtLjIyNi41NDUuNzY3Ljc2NyAwIDAgMS0xLjA5MSAwIC43Ny43NyAwIDAgMS0uMjI2LS41NDUuNzcuNzcgMCAwIDAtLjc3Mi0uNzcyLjc3MS43NzEgMCAwIDAtLjc3Mi43NzJabTEyLjM1IDMuMDg3YS43Ny43NyAwIDAgMS0uNzcyLjc3MmgtLjc3MnYuNzcyYS43NzMuNzczIDAgMCAxLTEuNTQ0IDB2LS43NzJoLTEuNTQ0di43NzJhLjc3My43NzMgMCAwIDEtMS4zMTcuNTQ2Ljc3NS43NzUgMCAwIDEtLjIyNi0uNTQ2di0uNzcySDEyYS43NzEuNzcxIDAgMSAxIDAtMS41NDRoLjc3MnYtMS41NDNIMTJhLjc3Ljc3IDAgMSAxIDAtMS41NDRoLjc3MnYtLjc3MmEuNzczLjc3MyAwIDAgMSAxLjMxNy0uNTQ2Ljc3NS43NzUgMCAwIDEgLjIyNi41NDZ2Ljc3MmgxLjU0NHYtLjc3MmEuNzczLjc3MyAwIDAgMSAxLjU0NCAwdi43NzJoLjc3MmEuNzcyLjc3MiAwIDAgMSAwIDEuNTQ0aC0uNzcydjEuNTQzaC43NzJhLjc3Ni43NzYgMCAwIDEgLjc3Mi43NzJabS0zLjA4OC0yLjMxNWgtMS41NDR2MS41NDNoMS41NDR2LTEuNTQzWiIvPg0KPC9zdmc+" alt="C#" />
+  <img src="https://img.shields.io/badge/SQL-1e3a86?style=for-the-badge&logoColor=white&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAIlSURBVHgBzVftUcMwDJU5/hMmwBvQDcgGsAFsABs0bMAGtBMAExAmoEyQMEHLBEIPyzQ1bmq36ZV3987p1ZYUWV8xlAlmtrIUyhCtMaalDBjqVwYlV8KR8EJo1ygOMVO+CGsxakE5gGLhWDjn3QEZj+q5JOVW2PDwaNh5dAVHERvgckvDwwpvKMGAGe0Pz0m7xFUlD3sNDWSmKred5yvhhLczxgdfqbIQ2KNQ33HEhhvZeC1rJXyTFHpWATiMIDoXngrPgnOfwrmuM18PVPGtPN4JpxRcccwAwAonKqAmd3cfKrimHqgHkUmXtKwha2vHMW1GqfQKsLTKrsFE6ysk7WJADJYGStVYGuaVzTw0SbvEzQ88PCaUAzmAbGh4d7xyTw0wEcXXP38YM9XfvhNCiKX+jtiSu8LfbthJR5wvfFr3vXmlljcwhlO7WFwW0nGsXgCqcE9fFlha1gL/RiDqwYL+BmuhZ1Cg4LWSEjIlNQ1HysFxRAdGzICa9odJ0i5EPh+wHRedZ9SCJ95uNsSZV3aZVISyPWJ1oCIXyffdEZtdPbC07G4nwdEvcqUWax2cLWUZk2vvFW3wQNV5C7zBLUcGiQ0yMANgmHngZQ1gzqwDQKmEUF/hsH7Sah3ww4n3UnJLzmnHBXXmgqHw/9qx3l/Dw+Odc/qKBmPDu2OusqJxYRIMwWAJYhpOzYaWXMDWwmnfx+lGAyIG+a4X/TwXLnK+hr8B0kglZbgIdPsAAAAASUVORK5CYII=" alt="SQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
@@ -54,6 +55,7 @@ I'm interested in open data, data-viz and the open web.
 
 
 ## My Stats
+<!-- 
 <p>
   <picture>
     <a href="https://github.com/anuraghazra/github-readme-stats">
@@ -66,6 +68,7 @@ I'm interested in open data, data-viz and the open web.
     </a>
   </picture>
 </p>
+ -->
 
 ![](https://komarev.com/ghpvc/?username=pjpscriv&style=flat-square&abbreviated=true)
 
