@@ -1,6 +1,6 @@
 # Hi 👋 I'm Peter💻🌱
 
-I'm a Full Stack developer from Aoteroa New Zealand currently living in Montreal, Canada 🍁. After 5 years working in e-commerce I’m taking a career break, learning French in Québec 🇫🇷, and dabbling a bit more in open source contribution.
+I'm a Montreal-based Full Stack developer from Aotearoa New Zealand, currently building tools to help people keep track of their satellites in space 🛰️. Before that I spent 5 years working in e-commerce, then took a career break to learn French in Québec 🇫🇷.
 
 I'm interested in data-viz, open data, and the open web.
 
